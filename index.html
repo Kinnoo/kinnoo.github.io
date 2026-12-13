@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ziyue Chen | Mathematics at the University of Edinburgh</title>
+  <meta name="description" content="Ziyue Chen studies reinforcement learning and stochastic control at the University of Edinburgh. Publications, teaching and education.">
+  <style>
+    :root{--ink:#142947;--muted:#4c6077;--blue:#144f9c;--line:#ced8e0;--serif:Georgia,'Times New Roman',serif}
+    *{box-sizing:border-box}
+    body{margin:0; color:var(--ink); background:#fbfbf8; font:16px/1.6 'Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    header,main,footer{width:min(1080px,88%);margin:auto}
+    a{color:var(--blue);text-decoration:none;text-underline-offset:.24em}
+    a:hover,a:focus-visible{text-decoration:underline}
+    a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+    header,nav,footer,.contact,.links{display:flex;align-items:center}
+    header,footer{justify-content:space-between;border-bottom:1px solid var(--line);padding:23px 0}
+    nav{gap:clamp(16px,3.4vw,44px);font-size:15px}
+    nav a,footer a{color:var(--ink)}
+    .mark{font:italic 32px/1 var(--serif);letter-spacing:-.08em;color:var(--ink)}
+    .hero{display:grid;grid-template-columns:1.33fr 1fr;gap:4%;align-items:center;padding:clamp(48px,6vw,82px) 0}
+    .eyebrow,.venue{color:var(--blue);font-weight:600;font-size:12px;letter-spacing:.105em;text-transform:uppercase}
+    h1,h2,h3,p{margin:0}
+    h1,h2,h3{font:normal 1em/1.12 var(--serif);text-wrap:balance}
+    h1{font-size:clamp(64px,7vw,98px);letter-spacing:-.055em;margin:.12em 0 .24em}
+    h2{font-size:clamp(33px,3.4vw,42px);letter-spacing:-.035em}
+    h3{font-size:clamp(23px,2.25vw,29px);letter-spacing:-.02em;line-height:1.2}
+    h3 a{color:var(--ink)}
+    .intro{max-width:55ch;font-size:clamp(17px,1.45vw,19px);line-height:1.6;color:#314760}
+    .contact{gap:10px;margin-top:24px;width:fit-content;font-size:16px}
+    .art{display:block;width:100%;height:auto;overflow:visible}
+    section{scroll-margin-top:20px}
+    .block{border-top:1px solid var(--ink);padding:36px 0 44px;display:grid;grid-template-columns:28% 1fr;gap:3.5%}
+    article+article{border-top:1px solid var(--line);margin-top:29px;padding-top:31px}
+    .venue{margin:5px 0 10px;line-height:1.6}
+    .authors,.note,.record p,footer{color:var(--muted)}
+    .authors{margin-top:10px;font-size:15px}
+    .note{margin-top:12px;max-width:68ch}
+    .links{gap:25px;font-size:15px;margin-top:12px;font-weight:500}
+    .links a:after{content:" ↗";font-size:.9em}
+    .record{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:baseline}
+    .record+.record{margin-top:19px}
+    .record strong{font-weight:600;font-size:17px}
+    .record small{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+    footer{font-size:14px;border-top:1px solid var(--line);border-bottom:none;padding:25px 0 42px}
+    @media(max-width:850px){
+      .hero{grid-template-columns:1.5fr 1fr;gap:2%}
+      .block{display:block}
+      h2{margin-bottom:25px}
+    }
+    @media(max-width:670px){
+      header{padding:18px 0}
+      .mark{font-size:27px}
+      nav{font-size:14px;gap:15px}
+      .hero{display:flex;align-items:stretch;flex-direction:column;padding:42px 0 26px}
+      h1{font-size:clamp(50px,14.3vw,74px);margin:.2em 0 .35em}
+      .eyebrow{font-size:10px;letter-spacing:.09em}
+      .art{width:min(70%,260px);margin:25px auto 0}
+      .block{padding:29px 0 35px}
+      .record{display:flex;flex-direction:column;gap:3px}
+      .record small{order:-1}
+      .venue{font-size:11px}
+      .note,.record p{font-size:15px}
+      footer{font-size:13px}
+    }
+    @media(max-width:365px){nav{font-size:13px;gap:10px}}
+    @media print{nav,.art,footer,header{display:none}.hero,.block{display:block;padding:18px 0}h1{font-size:48px}h2{font-size:26px;margin-bottom:14px}article,.record{break-inside:avoid}}
+  </style>
+</head>
+<body id="top">
+  <header>
+    <a class="mark" href="#top" aria-label="Ziyue Chen, home">ZC</a>
+    <nav aria-label="Main">
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#education">Education</a>
+    </nav>
+  </header>
+  <main>
+    <!-- 修改简介和邮箱时，记得同时更新页面顶部的 title 和 description。 -->
+    <div class="hero">
+      <div>
+        <p class="eyebrow">School of Mathematics · University of Edinburgh</p>
+        <h1>Ziyue Chen</h1>
+        <p class="intro">I’m a PhD student in mathematics at the University of Edinburgh. I study how quickly reinforcement learning algorithms can learn an optimal policy, particularly when states and actions are continuous.</p>
+        <p class="intro" style="margin-top:12px">My work connects reinforcement learning with stochastic control and optimisation. I’m also interested in applications to mathematical finance.</p>
+        <a class="contact" href="mailto:s2674476@ed.ac.uk">
+          <svg width="19" height="16" viewBox="0 0 21 17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="1.5" width="19" height="14" rx="2"/><path d="M2 3l8.5 6.5L19 3"/></svg>
+          s2674476@ed.ac.uk
+        </a>
+      </div>
+      <svg viewBox="-225 -193 450 386" class="art" aria-hidden="true" fill="none" id="curves"></svg>
+    </div>
+    <section class="block" id="publications">
+      <h2>Publications</h2>
+      <div>
+        <!-- 新增论文时，复制一整段 article，粘贴在这里，修改标题、作者和链接。 -->
+        <article>
+          <p class="venue">NeurIPS · 2026</p>
+          <h3><a href="https://arxiv.org/abs/2605.24939">Global linear convergence of entropy-regularized softmax policy gradient beyond tabular MDPs</a></h3>
+          <p class="authors">Ziyue Chen, David Šiška and Lukasz Szpruch</p>
+          <p class="note">When can policy gradient methods learn an optimal policy in continuous spaces? We identify conditions under which the gap to the optimal regularised value decays exponentially along the gradient flow.</p>
+          <div class="links"><a href="https://arxiv.org/abs/2605.24939">arXiv</a><a href="https://arxiv.org/pdf/2605.24939" aria-label="PDF of the NeurIPS paper">PDF</a></div>
+        </article>
+        <article>
+          <p class="venue">IEEE Transactions on Automatic Control · 2026</p>
+          <h3><a href="https://ieeexplore.ieee.org/document/11397320">Entropy-Regularized Backward Stochastic Control System With Partial Information: Optimality and Algorithm Implementation</a></h3>
+          <p class="authors">Ziyue Chen, Guangchen Wang and Qi Zhang</p>
+          <div class="links"><a href="https://ieeexplore.ieee.org/document/11397320">IEEE Xplore</a></div>
+        </article>
+        <article>
+          <p class="venue">SIAM Journal on Control and Optimization · 2025</p>
+          <h3><a href="https://epubs.siam.org/doi/10.1137/24M1684700">Backward Stochastic Control System with Entropy Regularization</a></h3>
+          <p class="authors">Ziyue Chen and Qi Zhang</p>
+          <div class="links"><a href="https://epubs.siam.org/doi/10.1137/24M1684700">SIAM</a><a href="https://arxiv.org/abs/2411.13219">arXiv</a></div>
+        </article>
+      </div>
+    </section>
+    <section class="block" id="teaching">
+      <h2>Teaching</h2>
+      <div>
+        <div class="record"><div><strong>University of Edinburgh</strong><p>As a tutor, I’ve taught probability, stochastic modelling, stochastic control, dynamic asset allocation and optimisation in finance.</p></div><small>2024–2026</small></div>
+        <div class="record"><div><strong>Fudan University</strong><p>Teaching assistant for Introduction to Mathematical Finance</p></div><small>2022–2023</small></div>
+      </div>
+    </section>
+    <section class="block" id="education">
+      <h2>Education</h2>
+      <div>
+        <div class="record"><div><strong>University of Edinburgh</strong><p>PhD student in Mathematics</p></div><small>2024–present</small></div>
+        <div class="record"><div><strong>Fudan University</strong><p>MSc in Operational Research and Cybernetics</p></div><small>2021–2024</small></div>
+        <div class="record"><div><strong>Shanghai University of Finance and Economics</strong><p>BSc in Mathematics and Applied Mathematics</p></div><small>2017–2021</small></div>
+        <div class="record"><div><strong>University of California, Berkeley</strong><p>Exchange student</p></div><small>2019–2020</small></div>
+      </div>
+    </section>
+  </main>
+  <footer><span>© Ziyue Chen</span><a href="#top">Back to top ↑</a></footer>
+  <!-- 装饰性的参数曲线，所有论文和导航均可独立于脚本使用。 -->
+  <script>
+    const art = document.getElementById('curves')
+    const {cos,sin,PI} = Math
+    for(let i=0;i<64;i++){
+      const f=i/63, a=2*PI*f
+      const path = document.createElementNS('http://www.w3.org/2000/svg','path')
+      let d=''
+      for(let j=0;j<361;j++){
+        const t=j*PI/180
+        const r=127+39*cos(3*t+.65)+35*cos(2*t+a)
+        const x=r*cos(t),y=r*sin(t)*.82+36*sin(2*t+a)
+        d+=(j?'L':'M')+(x*.93+y*.367).toFixed(2)+' '+(y*.93-x*.367).toFixed(2)
+      }
+      path.setAttribute('d',d+'Z')
+      path.setAttribute('stroke','hsl('+(207+26*f)+' 69% '+(30+23*f)+'%)')
+      path.setAttribute('opacity','.65')
+      path.setAttribute('stroke-width','.95')
+      art.appendChild(path)
+    }
+  </script>
+</body>
+</html>
