@@ -13,7 +13,7 @@
     a{color:var(--blue);text-decoration:none;text-underline-offset:.24em}
     a:hover,a:focus-visible{text-decoration:underline}
     a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
-    header,nav,footer,.contact,.links{display:flex;align-items:center}
+    header,nav,footer,.links{display:flex;align-items:center}
     header,footer{justify-content:space-between;border-bottom:1px solid var(--line);padding:23px 0}
     nav{gap:clamp(16px,3.4vw,44px);font-size:15px}
     nav a,footer a{color:var(--ink)}
@@ -27,7 +27,11 @@
     h3{font-size:clamp(23px,2.25vw,29px);letter-spacing:-.02em;line-height:1.2}
     h3 a{color:var(--ink)}
     .intro{max-width:55ch;font-size:clamp(17px,1.45vw,19px);line-height:1.6;color:#314760}
-    .contact{gap:10px;margin-top:24px;width:fit-content;font-size:16px}
+    .intro a,.authors a{white-space:nowrap;text-decoration:underline;text-decoration-color:#a6bbd5;text-decoration-thickness:1px}
+    .intro a:hover,.authors a:hover{text-decoration-color:currentColor}
+    .profiles{display:flex;align-items:center;flex-wrap:wrap;gap:6px 24px;margin-top:20px}
+    .profiles a{display:inline-flex;align-items:center;gap:8px;min-height:36px;font-size:16px;white-space:nowrap}
+    .profiles svg{width:18px;height:18px;flex-shrink:0}
     .art{display:block;width:100%;height:auto;overflow:visible}
     section{scroll-margin-top:20px}
     .block{border-top:1px solid var(--ink);padding:36px 0 44px;display:grid;grid-template-columns:28% 1fr;gap:3.5%}
@@ -82,12 +86,16 @@
       <div>
         <p class="eyebrow">School of Mathematics · University of Edinburgh</p>
         <h1>Ziyue Chen</h1>
-        <p class="intro">I’m a PhD student in mathematics at the University of Edinburgh. I study how quickly reinforcement learning algorithms can learn an optimal policy, particularly when states and actions are continuous.</p>
-        <p class="intro" style="margin-top:12px">My work connects reinforcement learning with stochastic control and optimisation. I’m also interested in applications to mathematical finance.</p>
-        <a class="contact" href="mailto:s2674476@ed.ac.uk">
-          <svg width="19" height="16" viewBox="0 0 21 17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="1.5" width="19" height="14" rx="2"/><path d="M2 3l8.5 6.5L19 3"/></svg>
-          s2674476@ed.ac.uk
-        </a>
+        <p class="intro">I’m a PhD student in mathematics at the University of Edinburgh, supervised by <a href="https://webhomes.maths.ed.ac.uk/~lszpruch/">Lukasz Szpruch</a> and <a href="https://webhomes.maths.ed.ac.uk/~dsiska/">David Šiška</a>.</p>
+        <p class="intro" style="margin-top:12px">I study how quickly reinforcement learning algorithms can learn an optimal policy in continuous state and action spaces. My work draws on stochastic control and optimisation. I’m also interested in applications to mathematical finance.</p>
+        <div class="profiles">
+          <a class="contact" href="mailto:s2674476@ed.ac.uk">
+            <svg width="19" height="16" viewBox="0 0 21 17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="1.5" width="19" height="14" rx="2"/><path d="M2 3l8.5 6.5L19 3"/></svg>
+            s2674476@ed.ac.uk
+          </a>
+          <a href="https://www.linkedin.com/in/ziyue-chen-890a441a8/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="3"/><g fill="#fff"><circle cx="6.45" cy="6.55" r="1.8"/><path d="M4.9 9.5H8v9.7H4.9zM10 9.5h3v1.3c.7-1.1 1.7-1.6 3.1-1.6 3.1 0 3.8 1.9 3.8 4.7v5.3h-3.1v-4.8c0-1.4-.2-2.6-1.8-2.6s-1.9 1.2-1.9 2.6v4.8H10z"/></g></svg>LinkedIn</a>
+          <a href="https://scholar.google.com/citations?user=PR3upZEAAAAJ&amp;hl=zh-CN"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 9 12 3l11 6-11 6zM5 11.3V17c4 4 10 4 14 0v-5.7M22 10v7"/></svg>Google Scholar</a>
+        </div>
       </div>
       <svg viewBox="-225 -193 450 386" class="art" aria-hidden="true" fill="none" id="curves"></svg>
     </div>
@@ -98,7 +106,7 @@
         <article>
           <p class="venue">NeurIPS · 2026</p>
           <h3><a href="https://arxiv.org/abs/2605.24939">Global linear convergence of entropy-regularized softmax policy gradient beyond tabular MDPs</a></h3>
-          <p class="authors">Ziyue Chen, David Šiška and Lukasz Szpruch</p>
+          <p class="authors">Ziyue Chen, <a href="https://webhomes.maths.ed.ac.uk/~dsiska/">David Šiška</a> and <a href="https://webhomes.maths.ed.ac.uk/~lszpruch/">Lukasz Szpruch</a></p>
           <p class="note">When can policy gradient methods learn an optimal policy in continuous spaces? We identify conditions under which the gap to the optimal regularised value decays exponentially along the gradient flow.</p>
           <div class="links"><a href="https://arxiv.org/abs/2605.24939">arXiv</a><a href="https://arxiv.org/pdf/2605.24939" aria-label="PDF of the NeurIPS paper">PDF</a></div>
         </article>
